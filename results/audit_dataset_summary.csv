@@ -1,0 +1,2 @@
+raw_rows,missing_country,dups_without_visitor_id,dups_with_visitor_id,clean_rows,overall_prev_%,unique_visitors,repeat_visitors,repeat_visit_rows,max_visits_single_visitor,median_visits_per_visitor,train_rows,train_prev_%,train_dates,cal_rows,cal_prev_%,cal_dates,test_rows,test_prev_%,test_dates,chronological_test_visitor_overlap_%,chronological_cal_visitor_overlap_%
+64684,820,424,397,63440,8.616,40218,10337,33559,4195,1.0,35526,8.3432,2016-02-25 to 2020-09-10,8882,7.5546,2020-09-10 to 2022-06-15,19032,9.6206,2022-06-15 to 2026-08-20,0.1944,0.4053
